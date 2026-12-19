@@ -1,0 +1,6 @@
+name: "longer-beam"
+displayName: "Longer Beam"
+author: "Max"
+description: "Increases Beam Node range"
+version: "1.0"
+minGameVersion: "146"
