@@ -1,5 +1,16 @@
-{"name":"longer-beam-node",
-  "localizedName":"Longer Beam Node",
-  "type":"BeamNode",
-  "range":15,
-  "requirements":[{item:"beryllium","amount":125}]}
+{
+  "name": "longer-beam-node",
+  "localizedName": "Longer Beam Node",
+  "type": "BeamNode",
+  "range": 15,
+  "requirements": [
+    {"item": "beryllium", "amount": 150}
+  ],
+  "research": {
+    "parent": "beam-node",
+    "requirements": [
+      {"item": "silicon", "amount": 100},
+      {"item": "beryllium", "amount": 100}
+    ]
+  }
+}
