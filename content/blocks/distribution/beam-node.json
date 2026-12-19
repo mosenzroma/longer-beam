@@ -2,4 +2,4 @@
   "localizedName":"Longer Beam Node",
   "type":"BeamNode",
   "range":15,
-  "requirements":[{item:"beryllium","amount":125]}}
+  "requirements":[{item:"beryllium","amount":125}]}
