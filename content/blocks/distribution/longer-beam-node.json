@@ -2,8 +2,9 @@
 	"localizedName": "Longer Beam Node",
 	"type": "BeamNode",
 	"category": "power",
-	"range": 15,
-	"powerBuffer": 5000,
+	"size": 2,
+	"range": 50,
+	"powerBuffer": 50000,
 	"requirements": [
 		"beryllium/150"
 	],
